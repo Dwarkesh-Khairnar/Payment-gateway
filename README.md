@@ -20,10 +20,10 @@ It is a college project but try to getting industry position
    
 ---
 ## Application Use flow
-                                             User scan QR
-                                                   |
-                                                 (Next)
-                                                   | 
+                                        User scan QR
+                                             |
+                                          (Next)
+                                             | 
                                     fill form on transection data
                                                    |
                                  ---------------------------------------
