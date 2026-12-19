@@ -26,15 +26,15 @@ It is a college project but try to getting industry position
                                              | 
                                     fill form on transection data
                                              |
-                         ---------------------------------------
+                           ---------------------------------------
                            |                 |                   |
                           Name              Mail           Transaction ID  
                            |                 |                   |
                            ---------------------------------------
                                              |
-                              Owner match transaction data with own payment app
-                                                   |
-                                      User get verification message 
+                        Owner match transaction data with own payment app
+                                             |
+                                User get verification message 
 
 ## Tech 
  - React.js
